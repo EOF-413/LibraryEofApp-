@@ -99,6 +99,3 @@ modules/
     ├── __init__.py
     └── paths.py          # AppType, AppPaths
 ```
-
-## Зависимости
-- LibraryLogSystem (LLS)
