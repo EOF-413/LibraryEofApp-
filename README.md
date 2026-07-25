@@ -10,7 +10,7 @@
 
 ## Установка
 
-```
+```py
 from modules import AppType, AppPaths
 ```
 
