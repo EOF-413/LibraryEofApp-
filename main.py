@@ -1,3 +1,20 @@
-from modules import Github
+from modules import log_init
 
-print(Github.search("EOF-413/AmazingMultiTool", 15))
+log = log_init('main')
+
+log.d(0)
+log.debug(0.5)
+
+log.i(1)
+log.info(1.5)
+
+log.w(2)
+log.warning(2.5)
+
+log.e(3)
+log.error(3.5)
+
+log.c(4)
+log.critical(4.5)
+
+print("ok")
